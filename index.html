@@ -1,57 +1,162 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Политика конфиденциальности / Privacy Policy — Cozy Ink Notepad</title>
-    <style>
-        body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; color: #222; max-width: 800px; margin: 0 auto; padding: 20px; background: #f4f6f8; }
-        .card { background: #fff; padding: 28px; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); margin-bottom: 24px; }
-        h1 { font-size: 22px; margin-top: 0; color: #111; }
-        h2 { font-size: 17px; margin-top: 20px; color: #1a1a1a; border-bottom: 1px solid #eee; padding-bottom: 4px; }
-        p, li { font-size: 14.5px; }
-        .date { color: #666; font-size: 13px; margin-bottom: 16px; }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4ecdd">
+  <meta name="description" content="Политика конфиденциальности Cozy Ink / Cozy Ink Privacy Policy">
+  <link rel="canonical" href="https://rdyshekov86-hue.github.io/Cozy-Ink-Notepad-app/">
+  <title>Политика конфиденциальности / Privacy Policy — Cozy Ink</title>
+  <style>
+    :root { color-scheme: light; --paper:#f4ecdd; --card:#fffaf1; --ink:#392f27; --muted:#766856; --accent:#714d36; --gold:#b58b4a; --line:#dfd1bd; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.68 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    header { padding:42px 20px 28px; text-align:center; background:linear-gradient(180deg,#eee2ce,rgba(244,236,221,0)); }
+    .mark { display:inline-grid; place-items:center; width:48px; height:48px; border:1px solid #d4be99; border-radius:50%; background:#fff8e9; color:var(--accent); font-size:23px; }
+    h1 { margin:12px auto 4px; max-width:900px; color:#493628; font:600 clamp(28px,5vw,42px)/1.18 Georgia,"Times New Roman",serif; }
+    .subtitle { color:var(--muted); margin:8px 0 18px; }
+    .effective { font-size:14px; color:var(--muted); }
+    nav { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin:20px auto 0; }
+    nav a,.top-link { display:inline-block; padding:8px 15px; border:1px solid var(--line); border-radius:999px; color:var(--accent); text-decoration:none; background:rgba(255,250,241,.8); font-weight:600; }
+    nav a:hover,.top-link:hover { background:#fff8e8; border-color:var(--gold); }
+    main { width:min(880px,calc(100% - 28px)); margin:0 auto 48px; }
+    .summary { margin:0 0 18px; padding:20px 22px; border:1px solid #d9c6a8; border-left:5px solid var(--gold); border-radius:18px; background:#fff8e9; }
+    .summary strong { color:#573b27; }
+    article { margin:14px 0; padding:24px clamp(18px,4vw,34px); border:1px solid rgba(143,113,77,.17); border-radius:20px; background:var(--card); box-shadow:0 8px 24px rgba(75,54,35,.045); }
+    h2 { margin:0 0 12px; color:#644631; font:600 23px/1.3 Georgia,"Times New Roman",serif; }
+    h3 { margin:18px 0 6px; color:#654c37; font-size:17px; }
+    p { margin:9px 0; }
+    ul { padding-left:22px; margin:8px 0; }
+    li { margin:7px 0; }
+    a { color:#684a31; text-underline-offset:3px; }
+    code { padding:1px 5px; border-radius:5px; background:#f1e8d9; font-size:.92em; }
+    .small { color:var(--muted); font-size:14px; }
+    .divider { height:1px; margin:24px 0; background:var(--line); }
+    footer { width:min(880px,calc(100% - 28px)); margin:0 auto 36px; padding:12px; color:var(--muted); text-align:center; font-size:13px; }
+    @media (max-width:560px) { header { padding-top:28px; } article { padding:20px 17px; border-radius:16px; } .summary { padding:17px; } }
+  </style>
 </head>
 <body>
+<header id="top">
+  <div class="mark" aria-hidden="true">✒</div>
+  <h1>Политика конфиденциальности<br><span lang="en">Privacy Policy</span></h1>
+  <p class="subtitle">Cozy Ink — блокнот для неспешной каллиграфии</p>
+  <div class="effective">Дата вступления в силу / Effective date: 19 декабря / December 19, 2026</div>
+  <nav aria-label="Выбор языка / Language selection">
+    <a href="#ru">Русский</a><a href="#en" lang="en">English</a>
+  </nav>
+</header>
+<main>
+  <section class="summary" aria-label="Кратко / At a glance">
+    <strong>Кратко:</strong> Cozy Ink не содержит рекламы, аналитики или трекеров. Приложение не запрашивает разрешение на интернет и не отправляет заметки на сервер. Данные заметок остаются в хранилище приложения; системная резервная копия Android может работать отдельно, если она включена на устройстве.
+    <div class="divider"></div>
+    <strong lang="en">In brief:</strong> Cozy Ink has no ads, analytics, or trackers. The app does not request Internet access or send notes to a server. Notes stay in app storage; Android system backup may operate separately if enabled on your device.
+  </section>
 
-<div class="card">
-    <h1>Политика конфиденциальности приложения «Cozy Ink Notepad»</h1>
-    <div class="date">Дата вступления в силу: 19 декабря 2026 г.</div>
-    <p>Настоящая Политика описывает порядок работы с информацией в мобильном приложении <strong>«Cozy Ink Notepad»</strong> (далее — «Приложение»), предоставляемом самозанятым разработчиком <strong>Дышековым Русланом Мухамедовичем</strong>.</p>
+  <article id="ru" lang="ru">
+    <h2>Политика конфиденциальности приложения «Cozy Ink»</h2>
+    <p>Настоящая Политика описывает, какие данные обрабатывает мобильное приложение <strong>Cozy Ink</strong> (далее — «Приложение») и как ими управляет пользователь. Разработчик: <strong>Руслан Дышеков</strong> (самозанятый разработчик).</p>
 
-    <h2>1. Обрабатываемые данные</h2>
-    <p>Приложение работает полностью автономно (офлайн), не содержит встроенной рекламы, аналитических трекеров и не подключается к внешним серверам.</p>
+    <h3>1. Автономная работа и отсутствие рекламы</h3>
     <ul>
-        <li><strong>Заметки и настройки:</strong> все тексты, история заметок, выбранные темы оформления бумаги, шрифты и настройки звука сохраняются исключительно локально в памяти вашего устройства (с использованием Android DataStore). Разработчик не имеет доступа к содержимому ваших записей.</li>
-        <li><strong>Экспорт файлов:</strong> при сохранении или отправке заметок в виде изображений (Screen, Story, Square, A4) файлы формируются на вашем устройстве и передаются только в те приложения, которые вы выберете сами через стандартное системное меню «Поделиться».</li>
+      <li><strong>В Приложении нет рекламы.</strong> В проект не включены рекламные SDK, аналитические или отслеживающие библиотеки; Приложение не использует рекламный идентификатор и не объявляет разрешение <code>AD_ID</code>.</li>
+      <li>Приложение не имеет учётных записей, своего сервера, облачной синхронизации или телеметрии. В манифесте Приложения не запрашивается разрешение <code>android.permission.INTERNET</code>; оно не открывает сетевые соединения и не передаёт разработчику тексты заметок, настройки или статистику использования.</li>
+      <li>Если пользователь нажимает ссылку поддержки или политики, Приложение передаёт фиксированный URL внешнему браузеру Android. Дальнейшее сетевое соединение и обработка данных происходят средствами браузера и соответствующего сайта, а не внутри Cozy Ink.</li>
     </ul>
 
-    <h2>2. Передача данных третьим лицам и ваши права</h2>
-    <p>Приложение не собирает и не передаёт персональные или технические данные третьим лицам. Вы можете в любой момент удалить все сохранённые заметки внутри Приложения, очистить данные Приложения в настройках Android или удалить само Приложение.</p>
-
-    <h2>3. Контакты</h2>
-    <p>По всем вопросам обращайтесь к Разработчику: <strong>dyshekovdavid@yandex.ru</strong></p>
-</div>
-
-<div class="card" lang="en">
-    <h1>Privacy Policy for «Cozy Ink Notepad»</h1>
-    <div class="date">Effective Date: December 19, 2026</div>
-    <p>This Privacy Policy explains how information is handled in the <strong>«Cozy Ink Notepad»</strong> mobile app (the «App»), provided by independent developer <strong>Ruslan Dyshekov</strong>.</p>
-
-    <h2>1. Information We Process</h2>
-    <p>The App operates completely offline, contains no advertising SDKs or third-party analytics trackers, and does not communicate with any backend servers.</p>
+    <h3>2. Какие данные хранятся на устройстве</h3>
+    <p>Для работы функций Приложение хранит локально:</p>
     <ul>
-        <li><strong>Notes & Preferences:</strong> All notes, history, paper themes, font choices, and audio preferences are stored strictly locally on your device via Android DataStore. The Developer has no access to your content.</li>
-        <li><strong>Exported Images:</strong> When you export a note (Screen, Story, Square, or A4), the image is rendered locally on your device and shared only via the standard Android system share sheet when initiated by you.</li>
+      <li>текст заметок, их заголовки (формируются из первой непустой строки), внутренние идентификаторы и время последнего изменения;</li>
+      <li>настройки оформления и воспроизведения: бумагу, цвет чернил, шрифт, скорость анимации, размер и начертание букв, интенсивность «влажных чернил», звук, текстуру и водяной знак.</li>
+    </ul>
+    <p>Данные заметок сохраняются в Android DataStore, а настройки — в локальных настройках Приложения. Они доступны Приложению в его приватной области хранения Android. Cozy Ink не применяет собственное шифрование базы данных; защита на устройстве зависит от блокировки экрана, версии Android и настроек устройства.</p>
+
+    <h3>3. Системное резервное копирование Android</h3>
+    <p>В манифесте Приложения разрешено системное резервное копирование Android (<code>android:allowBackup="true"</code>). Поэтому Android может включить данные Приложения в резервную копию или перенос данных, если соответствующая функция включена в настройках устройства и поддерживается его версией Android. Это управляется операционной системой и выбранной пользователем учётной записью/службой резервного копирования; у Cozy Ink нет собственного сервера резервных копий и разработчик не получает к ним доступ. Чтобы управлять этой возможностью, проверьте настройки резервного копирования Android.</p>
+
+    <h3>4. Разрешения</h3>
+    <p>Cozy Ink не запрашивает разрешения времени выполнения на микрофон, камеру, контакты, местоположение или общий доступ ко всему хранилищу. Звук шороха пера синтезируется локально и не использует микрофон. Для сохранения экспортов Приложение использует Android MediaStore, без широкого разрешения на файлы.</p>
+
+    <h3>5. Экспорт и передача в другие приложения</h3>
+    <ul>
+      <li>PNG, PDF и MP4 создаются на устройстве только после действия пользователя. Изображения сохраняются в «Изображения/CozyInk», документы — в «Загрузки/CozyInk», видео — в «Фильмы/CozyInk» средствами MediaStore Android.</li>
+      <li>Сохранённые экспорты находятся в общей медиатеке/папке загрузок и могут оставаться там после удаления Приложения. Пользователь может удалить их через Галерею или файловый менеджер.</li>
+      <li>При выборе «Поделиться» Android открывает системное меню отправки и передаёт выбранный файл только приложению, которое выберет пользователь. Получающее приложение может сохранить или передать файл дальше по собственным правилам; Cozy Ink не контролирует такую обработку.</li>
+      <li>Функция «Поделиться приложением» передаёт только подготовленный текст сообщения в выбранное пользователем приложение.</li>
     </ul>
 
-    <h2>2. Third Parties & Your Rights</h2>
-    <p>No personal or device data is collected or shared with third parties. You can delete your notes inside the App, clear App storage in Android settings, or uninstall the App at any time.</p>
+    <h3>6. Ссылки на сторонние сайты</h3>
+    <p>Кнопка поддержки открывает страницу YooMoney, а кнопка политики — этот сайт в системном браузере. Сайты и браузер могут обрабатывать IP-адрес и другие технические данные запроса в соответствии со своими политиками. Cozy Ink не использует WebView и не получает данные, которые пользователь вводит на этих сайтах.</p>
+    <p>Ссылка на политику: <a href="https://rdyshekov86-hue.github.io/Cozy-Ink-Notepad-app/">https://rdyshekov86-hue.github.io/Cozy-Ink-Notepad-app/</a>.</p>
 
-    <h2>3. Contact Information</h2>
-    <p>Developer contact email: <strong>dyshekovdavid@yandex.ru</strong></p>
-</div>
+    <h3>7. Срок хранения и удаление</h3>
+    <p>Заметки и настройки хранятся, пока пользователь не удалит их в Приложении, не очистит данные Cozy Ink в настройках Android или не удалит Приложение. Системные резервные копии, если включены, регулируются Android. Экспортированные файлы в общей медиатеке удаляются отдельно пользователем.</p>
 
-</body>
+    <h3>8. Дети</h3>
+    <p>Приложение не предназначено для целенаправленного сбора персональных данных детей. В нём нет аккаунтов, рекламы или пользовательской регистрации.</p>
+
+    <h3>9. Изменения политики</h3>
+    <p>Если способ работы Приложения с данными изменится, эта Политика будет обновлена. Дата актуальной редакции указана в начале документа. Перед выпуском новых функций разработчик должен проверить, что текст политики соответствует фактическому поведению приложения.</p>
+
+    <h3>10. Контакты</h3>
+    <p>Разработчик: Руслан Дышеков (самозанятый). Для вопросов о конфиденциальности используйте контактные данные разработчика, указанные на странице приложения в магазине. Перед публикацией политики рекомендуется добавить прямой адрес электронной почты для запросов по вопросам приватности.</p>
+  </article>
+
+  <article id="en" lang="en">
+    <h2>Cozy Ink Privacy Policy</h2>
+    <p>This Policy describes how the <strong>Cozy Ink</strong> mobile app (the “App”) handles information. Developer: <strong>Ruslan Dyshekov</strong>, independent self-employed developer.</p>
+
+    <h3>1. Offline operation and no advertising</h3>
+    <ul>
+      <li><strong>There are no ads in the App.</strong> The project includes no advertising SDKs, analytics or tracking libraries; the App does not use an advertising identifier or declare the <code>AD_ID</code> permission.</li>
+      <li>The App has no accounts, app-operated server, cloud sync, or telemetry. Its manifest does not request <code>android.permission.INTERNET</code>; Cozy Ink does not open network connections or send note text, settings, or usage statistics to the developer.</li>
+      <li>If you tap a support or privacy link, the App hands a fixed URL to Android's external browser. Any subsequent network connection and data processing happen in the browser and on the destination website, outside Cozy Ink.</li>
+    </ul>
+
+    <h3>2. Information stored on your device</h3>
+    <p>To provide its features, the App stores locally:</p>
+    <ul>
+      <li>note text, note titles (derived from the first non-empty line), internal identifiers, and the time each note was last changed;</li>
+      <li>appearance and playback preferences, including paper, ink, typeface, animation speed, font size and weight, wet-ink intensity, sound, texture, and watermark settings.</li>
+    </ul>
+    <p>Notes are stored in Android DataStore; preferences are stored in the App's local preferences. They reside in Android's private app storage. Cozy Ink does not apply custom database encryption; on-device protection depends on your screen lock, Android version, and device security settings.</p>
+
+    <h3>3. Android system backup</h3>
+    <p>The App manifest allows Android system backup (<code>android:allowBackup="true"</code>). Android may therefore include App data in a device backup or transfer if the feature is enabled in your device settings and supported by your Android version. This is controlled by the operating system and the backup account/service you selected; Cozy Ink has no backup server and the developer cannot access such backups. Review Android's backup settings to manage this feature.</p>
+
+    <h3>4. Permissions</h3>
+    <p>Cozy Ink does not request runtime access to the microphone, camera, contacts, location, or broad shared storage. Its paper-scratch sound is synthesized locally and does not use the microphone. Android MediaStore is used to save exports without broad file-storage permission.</p>
+
+    <h3>5. Exports and sharing</h3>
+    <ul>
+      <li>PNG, PDF, and MP4 files are generated on your device only after you choose an export action. Images are saved through MediaStore to Pictures/CozyInk, documents to Downloads/CozyInk, and videos to Movies/CozyInk.</li>
+      <li>Saved exports live in shared media or Downloads and may remain after uninstalling the App. You can remove them using your Gallery or file manager.</li>
+      <li>When you choose Share, Android's system chooser passes the selected file only to the app you select. That receiving app may store or forward the file under its own policies; Cozy Ink does not control that processing.</li>
+      <li>Share App sends only the prepared message text to the app you select.</li>
+    </ul>
+
+    <h3>6. Third-party websites</h3>
+    <p>The support button opens YooMoney, and the privacy button opens this policy in the system browser. Those sites and the browser may process your IP address and other technical request data under their own policies. Cozy Ink does not use a WebView and does not receive information you enter on those websites.</p>
+    <p>Policy URL: <a href="https://rdyshekov86-hue.github.io/Cozy-Ink-Notepad-app/">https://rdyshekov86-hue.github.io/Cozy-Ink-Notepad-app/</a>.</p>
+
+    <h3>7. Retention and deletion</h3>
+    <p>Notes and settings remain until you delete notes in the App, clear Cozy Ink's data in Android settings, or uninstall the App. Android system backups, if enabled, are controlled by Android. Exported files in shared media must be deleted separately by you.</p>
+
+    <h3>8. Children</h3>
+    <p>The App is not designed to knowingly collect children's personal information. It has no accounts, advertising, or user registration.</p>
+
+    <h3>9. Policy updates</h3>
+    <p>This Policy will be updated if the App's data practices change. The current revision date appears at the top. Before releasing new features, the developer should confirm this text still matches the App's actual behavior.</p>
+
+    <h3>10. Contact</h3>
+    <p>Developer: Ruslan Dyshekov, independent self-employed developer. For privacy questions, use the developer contact details on the App's store listing. Before publishing, we recommend adding a direct email address for privacy enquiries.</p>
+  </article>
+</main>
+<footer>
+  <a class="top-link" href="#top">Наверх / Back to top</a>
+  <p>Cozy Ink · Offline-first writing, no advertising.</p>
+</footer>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6cb654ffe99a01e',t:'MTc5NzczNTYxNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6cb654ffe99a01e',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
